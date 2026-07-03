@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Detour! finds delightfully unexpected Canadian micro-adventures for your next free weekend."
+    />
+    <link rel="stylesheet" href="/src/style.css">
+    <title>Detour! — Tiny trips. Big stories.</title>
+  </head>
+  <body>
+    <!-- Third-party JavaScript libraries used: Glide.js, AOS, Leaflet, Chart.js, canvas-confetti -->
+    <a class="skip-link" href="#main-content">Skip to the fun</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Detour home">
+        <span class="brand-mark" aria-hidden="true">↗</span>
+        detour!
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
+
+      <nav id="main-navigation" class="site-nav" aria-label="Main navigation">
+        <a href="#escapes">Escapes</a>
+        <a href="#vibe-check">Vibe check</a>
+        <a href="#map-section">Map</a>
+        <a class="nav-cta" href="#planner">Pick my detour</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="top" class="hero">
+        <div class="hero-copy" data-aos="fade-up">
+          <p class="eyebrow"><span>Weekend emergency?</span> We brought snacks.</p>
+          <h1>Your routine called.<br /><em>We hung up.</em></h1>
+          <p class="hero-intro">
+            Tiny Canadian trips for curious people, questionable playlists, and
+            gloriously unproductive weekends.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#planner">Rescue my weekend <span>↗</span></a>
+            <a class="text-link" href="#escapes">Browse the weird &amp; wonderful ↓</a>
+          </div>
+          <ul class="proof-list" aria-label="Detour benefits">
+            <li><strong>4</strong> provinces</li>
+            <li><strong>0</strong> boring itineraries</li>
+            <li><strong>∞</strong> snack stops</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" data-aos="zoom-in" data-aos-delay="150" aria-hidden="true">
+          <div class="sunburst"></div>
+          <div class="postcard postcard-back">
+            <span>OOO</span>
+            <p>out of office<br />out of excuses</p>
+          </div>
+          <div class="postcard postcard-front">
+            <div class="postcard-photo">
+              <span class="mountain mountain-one"></span>
+              <span class="mountain mountain-two"></span>
+              <span class="moon">●</span>
+            </div>
+            <div class="postcard-caption">
+              <span>Somewhere better</span>
+              <span>49.2827° N</span>
+            </div>
+          </div>
+          <div class="sticker sticker-round">GO<br />OUTSIDE</div>
+          <div class="sticker sticker-arrow">↗</div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Trip moods">
+        <div class="ticker-track">
+          <span>CHASE SUNSETS ✦ EAT THE PASTRY ✦ MISS THE EXIT ✦ FIND A BETTER VIEW ✦ </span>
+          <span aria-hidden="true">CHASE SUNSETS ✦ EAT THE PASTRY ✦ MISS THE EXIT ✦ FIND A BETTER VIEW ✦ </span>
+        </div>
+      </div>
+
+      <section id="escapes" class="section escapes-section">
+        <div class="section-heading" data-aos="fade-up">
+          <div>
+            <p class="eyebrow">Pick a portal</p>
+            <h2>Four ways to disappear<br />for the weekend.</h2>
+          </div>
+          <p>
+            Swipe through a few hand-picked exits. No airport sprinting. No
+            twelve-tab spreadsheet. Just good places with excellent snack potential.
+          </p>
+        </div>
+
+        <div class="glide adventure-glide" data-aos="fade-up" data-aos-delay="100">
+          <div class="glide__track" data-glide-el="track">
+            <ul class="glide__slides">
+              <li class="glide__slide">
+                <article class="adventure-card card-tofino">
+                  <div class="card-image">
+                    <img
+                      src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85"
+                      alt="Ocean waves reaching a sandy beach"
+                    />
+                    <span class="card-number">01</span>
+                    <span class="card-tag">salt mode</span>
+                  </div>
+                  <div class="card-body">
+                    <div>
+                      <p>British Columbia</p>
+                      <h3>Tofino</h3>
+                    </div>
+                    <p>Storm-watch, surf badly, and become emotionally attached to a bowl of chowder.</p>
+                    <button class="card-button" type="button" data-adventure-id="tofino">
+                      Check this vibe <span>→</span>
+                    </button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="glide__slide">
+                <article class="adventure-card card-banff">
+                  <div class="card-image">
+                    <img
+                      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85"
+                      alt="A mountain landscape under a bright sky"
+                    />
+                    <span class="card-number">02</span>
+                    <span class="card-tag">peak drama</span>
+                  </div>
+                  <div class="card-body">
+                    <div>
+                      <p>Alberta</p>
+                      <h3>Banff</h3>
+                    </div>
+                    <p>Ridiculous mountains, turquoise water, and a camera roll that will never recover.</p>
+                    <button class="card-button" type="button" data-adventure-id="banff">
+                      Check this vibe <span>→</span>
+                    </button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="glide__slide">
+                <article class="adventure-card card-montreal">
+                  <div class="card-image">
+                    <img
+                      src="https://images.unsplash.com/photo-1519178614-68673b201f36?auto=format&fit=crop&w=1200&q=85"
+                      alt="Warmly lit city street at dusk"
+                    />
+                    <span class="card-number">03</span>
+                    <span class="card-tag">snack quest</span>
+                  </div>
+                  <div class="card-body">
+                    <div>
+                      <p>Québec</p>
+                      <h3>Montréal</h3>
+                    </div>
+                    <p>Walk until hungry. Eat until brave. Repeat in increasingly ambitious French.</p>
+                    <button class="card-button" type="button" data-adventure-id="montreal">
+                      Check this vibe <span>→</span>
+                    </button>
+                  </div>
+                </article>
+              </li>
+
+              <li class="glide__slide">
+                <article class="adventure-card card-county">
+                  <div class="card-image">
+                    <img
+                      src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=1200&q=85"
+                      alt="Wine bottles resting in a rustic cellar"
+                    />
+                    <span class="card-number">04</span>
+                    <span class="card-tag">soft launch</span>
+                  </div>
+                  <div class="card-body">
+                    <div>
+                      <p>Ontario</p>
+                      <h3>The County</h3>
+                    </div>
+                    <p>Sandbanks, cider, tiny antique shops, and absolutely no urgency whatsoever.</p>
+                    <button class="card-button" type="button" data-adventure-id="county">
+                      Check this vibe <span>→</span>
+                    </button>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </div>
+
+          <div class="glide-controls" data-glide-el="controls">
+            <button type="button" data-glide-dir="<" aria-label="Previous adventure">←</button>
+            <div class="glide__bullets" data-glide-el="controls[nav]" aria-label="Choose adventure slide">
+              <button class="glide__bullet" data-glide-dir="=0" aria-label="Go to slide 1"></button>
+              <button class="glide__bullet" data-glide-dir="=1" aria-label="Go to slide 2"></button>
+              <button class="glide__bullet" data-glide-dir="=2" aria-label="Go to slide 3"></button>
+              <button class="glide__bullet" data-glide-dir="=3" aria-label="Go to slide 4"></button>
+            </div>
+            <button type="button" data-glide-dir=">" aria-label="Next adventure">→</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="planner" class="section planner-section">
+        <div class="planner-intro" data-aos="fade-right">
+          <p class="eyebrow">Decision fatigue, begone</p>
+          <h2>Let the tiny compass decide.</h2>
+          <p>
+            Give us your mood and your wallet’s emotional state. We’ll prescribe
+            one highly scientific weekend detour.
+          </p>
+          <div class="scribble" aria-hidden="true">zero spreadsheets required ↘</div>
+        </div>
+
+        <form class="planner-form" id="trip-form" data-aos="fade-left">
+          <div class="form-field">
+            <label for="vibe">Today I need...</label>
+            <select id="vibe" name="vibe">
+              <option value="wild">A little wilderness</option>
+              <option value="food">A heroic amount of food</option>
+              <option value="slow">To move at snail speed</option>
+              <option value="surprise">Dealer’s choice</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="budget">My budget says...</label>
+            <select id="budget" name="budget">
+              <option value="low">Let’s be charmingly frugal</option>
+              <option value="medium">We can order dessert</option>
+              <option value="high">Future me can deal with it</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="days">I can escape for...</label>
+            <select id="days" name="days">
+              <option value="1">One glorious day</option>
+              <option value="2" selected>A whole weekend</option>
+              <option value="3">A suspiciously long weekend</option>
+            </select>
+          </div>
+
+          <button class="button button-dark" type="submit">
+            Spin the compass <span aria-hidden="true">✦</span>
+          </button>
+        </form>
+
+        <div class="trip-result" id="trip-result" aria-live="polite" hidden>
+          <p class="result-kicker">The compass has spoken:</p>
+          <h3 id="result-name">Tofino</h3>
+          <p id="result-copy"></p>
+          <div class="result-meta">
+            <span id="result-days"></span>
+            <span id="result-budget"></span>
+          </div>
+          <a class="button button-primary" href="#map-section">See it on the map →</a>
+        </div>
+      </section>
+
+      <section id="vibe-check" class="section vibe-section">
+        <div class="section-heading" data-aos="fade-up">
+          <div>
+            <p class="eyebrow">Extremely serious data</p>
+            <h2>Run the vibe numbers.</h2>
+          </div>
+          <p>
+            Our patented-ish system compares each escape on scenery, snacks,
+            serenity, spontaneity, and bragging rights.
+          </p>
+        </div>
+
+        <div class="vibe-grid">
+          <div class="chart-card" data-aos="fade-right">
+            <div class="chart-card-header">
+              <div>
+                <p>Current contender</p>
+                <h3 id="chart-title">Tofino</h3>
+              </div>
+              <span>vibe-o-meter™</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="vibe-chart" aria-label="Radar chart comparing adventure qualities"></canvas>
+            </div>
+          </div>
+
+          <div class="vibe-notes" data-aos="fade-left">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>No fake urgency</h3>
+                <p>These trips are designed for actual humans, not travel influencers with a helicopter.</p>
+              </div>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Excellent snack radius</h3>
+                <p>Every detour has been judged by the only metric that matters: nearby carbohydrates.</p>
+              </div>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Story guaranteed</h3>
+                <p>Best case: core memory. Worst case: unforgettable roadside attraction.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="map-section" class="section map-section">
+        <div class="map-copy" data-aos="fade-up">
+          <p class="eyebrow">Your escape routes</p>
+          <h2>Canada is enormous.<br />Start somewhere delightful.</h2>
+          <p>Tap a dot, meet a detour, and casually begin rearranging your weekend.</p>
+        </div>
+        <div class="map-frame" data-aos="zoom-in">
+          <div id="adventure-map" aria-label="Interactive map showing Canadian adventure destinations"></div>
+          <div class="map-stamp" aria-hidden="true">GET<br />LOST<br /><small>responsibly</small></div>
+        </div>
+      </section>
+
+      <section class="section final-cta" data-aos="fade-up">
+        <p class="eyebrow">One free weekend. Zero excuses.</p>
+        <h2>Go make your camera roll interesting.</h2>
+        <p>The laundry will still be there Sunday night. Unfortunately.</p>
+        <button class="button button-primary celebration-button" type="button">
+          Fine, I’m going! <span>✦</span>
+        </button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">↗</span> detour!</a>
+      <p>Made for tiny trips, big snacks, and assignment deadlines.</p>
+      <p>© <span id="year"></span> Detour! Imaginary Travel Co.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
